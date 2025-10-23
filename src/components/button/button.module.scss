@@ -1,0 +1,25 @@
+
+@use '@/index.scss' as utils;
+
+.button{
+  display:inline-block;
+
+  padding:8px 16px;
+
+  @include utils.getFont(Roboto, 2em, 400, 1);
+
+  color: #d59191;
+
+  outline: 1px solid #d59191;
+
+  border-radius: 0.5em;
+
+  transition:0.5s ease;
+
+  &:hover{
+
+    background-color:#d59191;
+    color:#fff;
+  }
+}
+

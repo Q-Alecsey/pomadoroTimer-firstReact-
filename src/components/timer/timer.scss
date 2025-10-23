@@ -1,0 +1,110 @@
+
+@use "@/index.scss" as utils;
+
+.main__buttons{
+  margin-top: 2em;
+
+  display: flex;
+  justify-content: center;
+
+  gap: 1.5em;
+}
+
+.main__timer{
+  position: relative;
+
+  width:100%;
+  height:70%;
+}
+
+.main__timer-button{
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+
+  width:350px;
+  height:350px;
+
+  background-color: transparent;
+
+  z-index: 100;
+}
+
+@property --angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.main__timer-loader{
+  position:absolute;
+
+  top:50%;
+  left:50%;
+  transform: translate(-50%,-50%);
+
+  z-index: 10;
+
+  width:350px;
+  height:350px;
+
+  --angle: 0deg;
+
+  background: conic-gradient(#d59191 var(--angle), #fff 0deg);
+
+  border-radius: 50%;
+
+  transition: --angle 0.5s ease;
+}
+
+.main__timer-wrapper{
+  display: flex;
+
+  flex-direction: column;
+  justify-content: center;
+
+  position:absolute;
+
+  top:50%;
+  left:50%;
+  transform: translate(-50%,-50%);
+
+  z-index: 15;
+
+  width:300px;
+  height:300px;
+
+  background-color: utils.$default-color;
+
+  border-radius: 50%;
+
+  text-align: center;
+
+  border: 1px solid white;
+}
+
+.main__timer-title{
+  @include utils.getFont(Poppins, 4em, 600, 1);
+
+  color: utils.$white;
+}
+
+.main__reset-wrapper{
+  display:flex;
+
+  justify-content: center;
+}
+
+.main__timer-stopped{
+  @include utils.getFont(Poppins, 1.2em, 600, 1);
+
+  color: utils.$white;
+
+}
+
+.stopped{
+  display:none;
+}
+

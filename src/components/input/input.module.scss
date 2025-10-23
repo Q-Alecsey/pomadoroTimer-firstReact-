@@ -1,0 +1,17 @@
+
+@use "@/index" as utils;
+
+.input{
+  width:1.4em;
+  height:1.4em;
+
+  text-align:center;
+
+  color: utils.$white;
+  background-color: utils.$default-color;
+  outline:1px solid utils.$white;
+
+  vertical-align: text-top;
+
+  @include utils.getFont(Poppins, 0.8em, 600, 1);
+}

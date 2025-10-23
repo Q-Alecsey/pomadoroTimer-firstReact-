@@ -1,0 +1,49 @@
+
+@use "@/index" as utils;
+
+.main__settings{
+  margin-top: 0.8em;
+}
+
+.main__settings-title{
+  @include utils.getFont(Poppins, 1.5em, 600, 1);
+
+  text-align: center;
+
+  color: #fff;
+}
+
+.main__settings-change__timer{
+  margin-top: 1.7em;
+  padding:0.3em;
+
+  height:1.1em;
+
+  @include utils.getFont(Poppins, 5em, 600, 1);
+
+  text-align: center;
+
+  color: utils.$white;
+  outline:1px solid utils.$white;
+}
+
+.main__settings-change__timer{
+  display:flex;
+  justify-content: space-between;
+}
+
+.main__settings-prompt{
+  margin-top: 20px;
+
+  @include utils.getFont(Poppins, 1.2em, 400, 1);
+
+  color: utils.$white;
+}
+
+.main__settings-submit__wrapper{
+  margin-top: 5em;
+
+  display:flex;
+  justify-content: center;
+}
+
